@@ -151,3 +151,33 @@ footer{padding-inline:clamp(24px,7vw,100px)}
  .live-gallery-grid{grid-auto-rows:135px}
  .tracklist li{font-size:12px}
 }
+
+/* ===== NEW ART DIRECTION: EDITORIAL / INDIE HIP-HOP ZINE ===== */
+:root{--bg:#f1ecdf;--panel:#e6dfd0;--white:#18243a;--muted:#596174;--line:#c8c0b1;--accent:#2456f5}
+body{background:var(--bg);color:var(--white)}
+.site-header{background:#f1ecdfed;border-bottom:1px solid #c8c0b1;color:#18243a}
+.brand,.brand span{color:#18243a}.brand span,.signature span,.blog-footer span{color:#2456f5}
+.brand small{color:#687087}.site-header nav a{color:#38445b}.site-header nav a:hover,.text-link:hover{color:#2456f5}
+.menu-toggle{color:#18243a}
+.hero{background:radial-gradient(ellipse at 77% 40%,#b9c9f7 0,#e2dccc 34%,#f1ecdf 72%);color:#18243a}
+.hero:after{background:repeating-linear-gradient(115deg,transparent 0 90px,#1b2b4a0b 91px 92px)}
+.hero-grain{opacity:.10}.hero h1 span{color:#2456f5}.hero-sub{color:#39445b}.eyebrow{color:#596174}
+.hero-mark{color:#2456f50d}.hero-mark span{color:#2456f522}.hero-bottom{color:#647087}
+.button-light{background:#2456f5;color:#fff}.button-light:hover{background:#173ec0}
+.text-link{color:#18243a}.section-label{color:#2456f5;border-color:#c8c0b1}
+.intro h2 em,.music-heading h2 em,.story h2 em,.contact h2 em{color:#2456f5}
+.body-copy{color:#48536a}.body-copy strong,.role-note strong{color:#18243a}
+.role-note{background:#e6dfd0;border-left-color:#2456f5;color:#48536a}
+.role-note span{color:#2456f5}.signature{color:#18243a}
+.music-band{background:#18243a;color:#f1ecdf}.music-band .eyebrow{color:#aebce3}.music-band .muted{color:#c0c8d9}
+.platforms{border-color:#53617d}.platforms a{border-color:#53617d}.platforms a span,.platforms i{color:#b5c0d9}.platforms a:hover{color:#ff805f}
+.album{background:#e6dfd0}.album-art{border:1px solid #b8ad9b;box-shadow:14px 18px 35px #18243a20}
+.album-info h2 span{color:#2456f5}.album-tagline{color:#2456f5}.album-info>p:not(.eyebrow):not(.album-tagline){color:#48536a}
+.collabs{border-color:#c8c0b1}.collabs span{color:#687087}.collabs b{background:#f1ecdf;border-color:#c8c0b1;color:#18243a}.collabs small{color:#596174}
+.tracklist-title{color:#596174;border-color:#c8c0b1}.tracklist li{border-color:#d0c8ba;color:#18243a}.tracklist li:before,.tracklist li small{color:#687087}.tracklist li:hover{background:#2456f50b}
+.live-gallery{background:#f1ecdf}.live-photo{background:#d6cebf;border-color:#c8c0b1}.live-photo img{filter:saturate(1.04) contrast(1.02)}
+.band{background:#dce4f5}.band h2 em{color:#2456f5}.band-description{color:#48536a}.band-description strong{color:#18243a}.lineup{border-color:#aebbd6}.lineup>div{border-color:#aebbd6}.lineup>div:hover{background:#2456f50b}.lineup span{color:#687087}.lineup small{color:#2456f5}
+.story{background:#18243a;color:#f1ecdf}.story .eyebrow{color:#aebce3}.story h2 em{color:#ff805f}.story .section-label{color:#ff9a7e;border-color:#53617d}.blog{border-color:#53617d}.blog-meta{color:#b5c0d9}.blog p:not(.blog-meta){color:#d2d8e4}.blog strong{color:#fff}.blog-footer{color:#fff}.blog-footer span{color:#ff805f}
+.contact{background:radial-gradient(ellipse at 75% 70%,#c6d2f4,#f1ecdf 68%);color:#18243a}.contact h2 em{color:#2456f5}.contact-links a{border-color:#9ca7be}.contact-links a:hover{color:#2456f5;border-color:#2456f5}
+footer{background:#18243a;color:#b5c0d9;border-color:#53617d}footer .brand{color:#fff}footer .brand span{color:#ff805f}footer>a:last-child{color:#d2d8e4}
+@media(max-width:700px){.site-header nav{background:#f1ecdf;border-color:#c8c0b1}.hero{background:radial-gradient(ellipse at 75% 60%,#b9c9f7 0,#e2dccc 38%,#f1ecdf 78%)}.hero-portrait{opacity:.68}}

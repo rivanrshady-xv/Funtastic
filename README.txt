@@ -1,34 +1,27 @@
-REFUN OFFICIAL WEBSITE — GITHUB PAGES READY
-==========================================
+REFUN OFFICIAL WEBSITE — GITHUB PAGES PACKAGE
 
-Paket ini berisi website ReFun versi terbaru yang sudah disiapkan untuk GitHub Pages.
+This version uses a new editorial / indie hip-hop zine art direction:
+warm paper/ivory backgrounds, deep navy sections, vivid cobalt blue accents,
+and small coral highlights. It is intentionally different from the previous
+black/charcoal urban design.
 
-ISI WEBSITE
-- index.html: halaman official ReFun
-- style.css dan script.js: tampilan responsif dan navigasi
-- assets/: foto profil ReFun, 5 foto panggung, dan artwork FUNTASTIC
-- robots.txt dan .nojekyll
+UPLOAD TO GITHUB PAGES
+1. Download and extract this ZIP.
+2. Open the repository: https://github.com/rivanshady-xv/Funtastic
+3. Open the repository root (the main Code tab).
+4. Choose Add file > Upload files.
+5. Upload ALL extracted items together: index.html, style.css, script.js,
+   robots.txt, .nojekyll, and the assets folder.
+6. Commit changes to the main branch.
+7. In Settings > Pages, make sure deployment is configured from the main
+   branch and /(root).
+8. Wait for GitHub Pages to finish deploying, then refresh the website.
 
-CARA PUBLISH GRATIS MELALUI GITHUB PAGES
-1. Login atau daftar di https://github.com/
-2. Klik tombol + di kanan atas, pilih New repository.
-3. Isi Repository name: refunmusic
-4. Pilih Public, lalu klik Create repository.
-5. Di halaman repository, pilih Add file > Upload files.
-6. Ekstrak ZIP ini di HP/komputer. Upload SEMUA ISI folder (index.html, style.css, script.js, assets, robots.txt, .nojekyll). Jangan upload folder pembungkusnya; index.html harus berada langsung di root repository.
-7. Klik Commit changes.
-8. Buka Settings > Pages.
-9. Pada Build and deployment, pilih Deploy from a branch.
-10. Pilih Branch: main dan Folder: /(root), lalu Save.
-11. Tunggu beberapa menit. Alamat website biasanya menjadi:
-    https://USERNAME.github.io/refunmusic/
-    Ganti USERNAME dengan username GitHub milikmu.
-
-CATATAN PENTING
-- Saya belum bisa menerbitkan langsung ke akun GitHub karena belum ada akses/otorisasi ke akun GitHub milikmu. Paket ini sudah siap diunggah; langkah di atas menerbitkannya melalui GitHub Pages.
-- Website ini memakai path relatif untuk file CSS, JavaScript, dan foto sehingga cocok untuk alamat project GitHub Pages.
-- Setelah website terbit, kirimkan URL GitHub Pages yang muncul. Canonical URL, Open Graph URL, robots.txt, dan sitemap dapat disesuaikan dengan alamat final tersebut.
-- SEO tidak menjamin website langsung muncul di Google. Setelah online, daftarkan URL final di Google Search Console.
-
-KONTEN ARTIS
-ReFun (REFUN) adalah rapper dan penulis lagu asal Jambi, lahir di Kuala Tungkal pada 1995. Music producer ReFun adalah J2's. Situs memuat profil, FUNTASTIC (10 track), tautan Spotify dan YouTube, galeri foto panggung, serta informasi kolaborasi.
+IMPORTANT
+- Keep the assets folder beside index.html.
+- Do not upload the outer ZIP file itself.
+- The site is responsive for phones and desktop screens.
+- Artist identity: ReFun is a rapper and songwriter. J2's is credited as
+  ReFun's music producer.
+- Existing supplied artist portrait, FUNTASTIC artwork, and five live photos
+  are retained in assets/.
